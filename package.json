@@ -1,6 +1,6 @@
 {
   "name": "@lite-js/xml",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Maintaining XML in Pure Javascript (IN BOTH NODE.JS & BROWSERS)",
   "license": "MIT",
   "main": "index.js",
@@ -39,7 +39,7 @@
     "dev": "webpack-dev-server",
     "lint": "standard",
     "lint-fix": "standard --fix",
-    "test": "torch --renderer --recursive test/renderer",
+    "test": "node test/main/comments.js && torch --renderer --recursive test/renderer",
     "test-live": "torch --interactive --watch --recursive test/renderer"
   },
   "standard": {
